@@ -1,0 +1,8 @@
+print("=========================")
+print("    THE CORNER CAFE")
+print("=========================")
+print("Flat white           3.40")
+print("Croissant            2.75")
+print("-------------------------")
+print("TOTAL                6.15")
+print("=========================")
